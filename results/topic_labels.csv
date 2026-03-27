@@ -1,0 +1,12 @@
+topic_id,label,top_words
+0,Data Analysis & Information Systems,"data, model, analysis, user, study, information, approach, paper, different, system"
+1,Mathematics & Theory,"space, group, equation, result, function, prove, theory, paper, solution, also"
+2,Physics & Dynamic Systems,"model, system, dynamic, time, flow, wave, particle, effect, equation, surface"
+3,Deep Learning & Neural Networks,"network, learning, neural, model, task, deep, approach, image, training, data"
+4,Astronomy & Astrophysics,"mass, star, galaxy, cluster, observation, source, spectrum, find, region, dark"
+5,Electrical Engineering & Communications,"power, code, energy, channel, device, design, communication, system, array, scheme"
+6,Statistical Modeling,"model, method, data, distribution, approach, parameter, sample, proposed, function, estimation"
+7,Optimization Algorithms,"algorithm, problem, method, optimization, solution, function, gradient, cost, system, optimal"
+8,Biological Research & Reviews,"test, cell, development, research, system, review, future, area, recent, discus"
+9,Quantum Physics,"state, quantum, phase, magnetic, field, transition, spin, temperature, energy, structure"
+10,Graph Theory & Mathematics,"graph, problem, number, bound, set, result, show, matrix, time, two"
